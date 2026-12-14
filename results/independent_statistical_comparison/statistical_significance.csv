@@ -1,0 +1,4 @@
+Model A,Model B,Both Correct,Only A Correct,Only B Correct,Both Incorrect,Statistic,P-value,Accuracy Difference (A-B),Higher Accuracy,Adjusted P-value,Statistically Significant
+GMM (77 features),GMM (76 features),204,0,200,0,0.0,1.2446030555722283e-60,-0.49504950495049505,GMM (76 features),3.733809166716685e-60,True
+GMM (77 features),Random Forest,200,4,200,0,4.0,5.5597870010725e-54,-0.48514851485148514,Random Forest,1.1119574002145e-53,True
+GMM (76 features),Random Forest,400,4,0,0,0.0,0.125,0.009900990099009901,GMM (76 features),0.125,False

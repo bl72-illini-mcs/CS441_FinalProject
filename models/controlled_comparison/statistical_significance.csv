@@ -1,0 +1,4 @@
+Model A,Model B,Both Correct,Only A Correct,Only B Correct,Both Incorrect,Statistic,P-value,Accuracy Difference (A-B),Higher Accuracy,Adjusted P-value,Statistically Significant
+Logistic Regression,GMM,306338,8137,6259,7129,6259.0,2.5814439774917007e-55,0.00572800224484007,Logistic Regression,2.5814439774917007e-55,True
+Logistic Regression,Random Forest,314471,4,13242,146,4.0,0.0,-0.0403766207226799,Random Forest,0.0,True
+GMM,Random Forest,312584,13,15129,137,13.0,0.0,-0.04610462296751997,Random Forest,0.0,True
